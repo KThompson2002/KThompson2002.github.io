@@ -1,0 +1,553 @@
+
+
+<!DOCTYPE html>
+<html lang="en" itemscope itemtype="http://schema.org/WebPage">
+  <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+    
+
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+
+ 
+
+
+      <title>Exploring Task Guidance for Data Driven World Models on Hardware - </title>
+
+  <meta name="description" content="Work with the Interactive and Emergent Autonomy Lab to deploy world models on the Hello Robot Stretch 3">
+  <meta name="author" content="Kyle Thompson"/><script type="application/ld+json">
+{
+    "@context": "http://schema.org",
+    "@type": "WebSite",
+    "name": "Kyle Thompson",
+    
+    "url": "http:\/\/localhost:1313\/"
+}
+</script><script type="application/ld+json">
+{
+  "@context": "http://schema.org",
+  "@type": "Organization",
+  "name": "",
+  "url": "http:\/\/localhost:1313\/"
+  
+  
+  
+  
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "http://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [{
+        "@type": "ListItem",
+        "position": 1,
+        "item": {
+          "@id": "http:\/\/localhost:1313\/",
+          "name": "home"
+        }
+    },{
+        "@type": "ListItem",
+        "position": 3,
+        "item": {
+          "@id": "http:\/\/localhost:1313\/projects\/world_model\/",
+          "name": "Exploring task guidance for data driven world models on hardware"
+        }
+    }]
+}
+</script><script type="application/ld+json">
+{
+  "@context": "http://schema.org",
+  "@type": "Article",
+  "author": {
+    "name" : "Kyle Thompson"
+  },
+  "headline": "Exploring Task Guidance for Data Driven World Models on Hardware",
+  "description" : "Work with the Interactive and Emergent Autonomy Lab to deploy world models on the Hello Robot Stretch 3",
+  "inLanguage" : "en",
+  "wordCount":  1014 ,
+  "datePublished" : "2026-10-27T10:26:31-05:00",
+  "dateModified" : "2026-10-27T10:26:31-05:00",
+  "image" : "http:\/\/localhost:1313\/img\/profile.png",
+  "keywords" : [ "" ],
+  "mainEntityOfPage" : "http:\/\/localhost:1313\/projects\/world_model\/",
+  "publisher" : {
+    "@type": "Organization",
+    "name" : "http:\/\/localhost:1313\/",
+    "logo" : {
+        "@type" : "ImageObject",
+        "url" : "http:\/\/localhost:1313\/img\/profile.png",
+        "height" :  60 ,
+        "width" :  60
+    }
+  }
+}
+</script>
+
+
+<meta property="og:title" content="Exploring Task Guidance for Data Driven World Models on Hardware" />
+<meta property="og:description" content="Work with the Interactive and Emergent Autonomy Lab to deploy world models on the Hello Robot Stretch 3">
+<meta property="og:image" content="http://localhost:1313/img/profile.png" />
+<meta property="og:url" content="http://localhost:1313/projects/world_model/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Kyle Thompson" />
+
+  <meta name="twitter:title" content="Exploring Task Guidance for Data Driven World Models on Hardware" />
+  <meta name="twitter:description" content="Work with the Interactive and Emergent Autonomy Lab to deploy world models on the Hello Robot Stretch 3">
+  <meta name="twitter:image" content="http://localhost:1313/img/profile.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link href='http://localhost:1313/img/favicon.ico' rel='icon' type='image/x-icon'/>
+  <meta name="generator" content="Hugo 0.152.0">
+  <link rel="alternate" href="http://localhost:1313/index.xml" type="application/rss+xml" title="Kyle Thompson"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css" integrity="sha384-5TcZemv2l/9On385z///+d7MSYlvIEw9FuZTIdZ14vJLqWphw7e7ZPuOiCHJcFCP" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.0.1/css/brands.css" integrity="sha384-+eXGm6TmVoCZR1gX03US+L++L2mJIfOvp2X0+luTuEktXaF5F+e3zn0sO0HBvOyT" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.0.1/css/fontawesome.css" integrity="sha384-B5nyPZa7e84uCJEYHtevCdVYtQosWsbDSRtq3cy/jeSVtQW05GL8CKXO7waXsjPK" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.0.1/css/regular.css" integrity="sha384-V71z/A/p/DGaZAryHhiSXRQj8HdQmK2nBgL2bX23MGD+h6ZKpyxOO76f5eSXmIaj" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.0.1/css/solid.css" integrity="sha384-1IIShlrK5iYgvS7OAgIH3prz4RAFP7hHZ2MaLIb9l3+trFwwnw/NdCWcUHlymZDU" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.0.1/css/svg.css" integrity="sha384-iBa7uugTOHXqQ2ngvDYJyKrPPQbd9n2P3EQe+o/0+HZe5TNvV+LO5X0lLLUrXLHP" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.0.1/css/svg-with-js.css" integrity="sha384-STWnS5AGz6M2YxsnGAd536EqcE2y+ktGovMMuhtXLsCBtl7lujeQj2eN4eDxa57x" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.0.1/css/v4-font-face.css" integrity="sha384-fH83IkgQi7kturzlxpXfNdsR8aUOcqj5HUORRVnSvJgObZkIw6aqKAaQx20IWyB/" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.0.1/css/v4-shims.css" integrity="sha384-cCODJHSivNBsaHei/8LC0HUD58kToSbDU+xT7Rs51BO1v/IvgT/uM0W6xMoUqKfn" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.0.1/css/v5-font-face.css" integrity="sha384-atSdF89mIn15dv+o2LKkDM6mCh3hwh6A7mwZ6F2it/kenqZbMu+QW/ye1OG4XSWV" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@3.4.1/dist/css/bootstrap.min.css" integrity="sha384-HSMxcRTRxnN+Bdg0JdbxYKrThecOKuH5zCYotlSAcp1+c8xmyTe9GYg1l9a69psu" crossorigin="anonymous"><link rel="stylesheet" href="http://localhost:1313/css/main.css" /><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lora:400,700,400italic,700italic" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800" />
+  <link rel="stylesheet" href="http://localhost:1313/css/highlight.min.css" /><link rel="stylesheet" href="http://localhost:1313/css/codeblock.css" /><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/photoswipe/4.1.2/photoswipe.min.css" integrity="sha384-h/L2W9KefUClHWaty3SLE5F/qvc4djlyR4qY3NUV5HGQBBW7stbcfff1+I/vmsHh" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/photoswipe/4.1.2/default-skin/default-skin.min.css" integrity="sha384-iD0dNku6PYSIQLyfTOpB06F2KCZJAKLOThS5HRe8b3ibhdEQ6eKsFf/EeFxdOt5R" crossorigin="anonymous">
+
+
+
+<link rel="stylesheet" href="/css/custom.9d84f24188e889b239756195bbe85cee8df40a4c68ac6f5f18c4190d0bca4c3c.css" />
+
+<script>
+  MathJax = {
+    tex: {
+      inlineMath: [['$', '$']],
+      displayMath: [['$$', '$$']]
+    }
+  };
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+  </head>
+  <body>
+    <nav class="navbar navbar-default navbar-fixed-top navbar-custom">
+  <div class="container-fluid">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#main-navbar">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <a class="navbar-brand" href="http://localhost:1313/">Kyle Thompson</a>
+    </div>
+
+    <div class="collapse navbar-collapse" id="main-navbar">
+      <ul class="nav navbar-nav navbar-right">
+        
+        
+        <li class="navlinks-container">
+          <a class="navlinks-parent" role="button" tabindex="0">Featured Projects</a>
+          <div class="navlinks-children">
+            
+            
+              <a href="/projects/world_model/">Exploring Task Guidance for Data Driven World Models on Hardware</a>
+            
+              <a href="/projects/paws/">Open Vocabulary Semantic Memory for Unitree Go2</a>
+            
+              <a href="/projects/ball_catcher/">Ball Catching Franka Arm with YOLO</a>
+            
+          </div>
+        </li>
+
+        
+          
+            <li>
+              <a title="About Me" href="/about/">About Me</a>
+            </li>
+          
+        
+          
+            <li>
+              <a title="Resume" href="/resume.pdf">Resume</a>
+            </li>
+          
+        
+
+        
+
+        
+      </ul>
+    </div>
+
+    
+      <div class="avatar-container">
+        <div class="avatar-img-border">
+          <a title="Kyle Thompson" href="http://localhost:1313/">
+            <img class="avatar-img" src="http://localhost:1313/img/profile.png" alt="Kyle Thompson" />
+           
+          </a>
+        </div>
+      </div>
+    
+
+  </div>
+</nav>
+
+
+
+
+    
+
+
+<div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
+
+<div class="pswp__bg"></div>
+
+<div class="pswp__scroll-wrap">
+    
+    <div class="pswp__container">
+      <div class="pswp__item"></div>
+      <div class="pswp__item"></div>
+      <div class="pswp__item"></div>
+    </div>
+    
+    <div class="pswp__ui pswp__ui--hidden">
+    <div class="pswp__top-bar">
+      
+      <div class="pswp__counter"></div>
+      <button class="pswp__button pswp__button--close" title="Close (Esc)"></button>
+      <button class="pswp__button pswp__button--share" title="Share"></button>
+      <button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button>
+      <button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button>
+      
+      
+      <div class="pswp__preloader">
+        <div class="pswp__preloader__icn">
+          <div class="pswp__preloader__cut">
+            <div class="pswp__preloader__donut"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
+      <div class="pswp__share-tooltip"></div>
+    </div>
+    <button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)">
+    </button>
+    <button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)">
+    </button>
+    <div class="pswp__caption">
+      <div class="pswp__caption__center"></div>
+    </div>
+    </div>
+    </div>
+</div>
+
+
+  
+  
+  
+
+
+
+
+
+
+  
+
+  <header class="header-section ">
+    
+    
+    <div class="intro-header no-img">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+            <div class="projects-heading">
+              
+                <h1>Exploring Task Guidance for Data Driven World Models on Hardware</h1>
+              
+              
+                <hr class="small">
+              
+              
+              
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  
+  </header>
+
+
+    
+<div class="container" role="main">
+  <div class="row">
+    <div class="col-lg-10 col-lg-offset-1 col-md-10 col-md-offset-1">
+      <article role="main" class="blog-post">
+        
+        <div class="repo-links">
+          
+            <a href="https://github.com/KThompson2002/msr_goal_world_model/tree/main" target="_blank" rel="noopener noreferrer" class="github-link">
+              <i class="fab fa-github"></i> World Model Code
+            </a>
+          
+          
+            <a href="https://github.com/KThompson2002/stretch_cbf_control" target="_blank" rel="noopener noreferrer" class="github-link">
+              <i class="fab fa-github"></i> Robot Control Code
+            </a>
+          
+        </div>
+        
+        <h2 id="overview">Overview</h2>
+<p>This project seeks to develop methods to safely deploy world model training on hardware, collect quality data and limit hallucinations of said models, and utilize trained world models to complete a variety of tasks after limited training.</p>
+<div class="video-container">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/I4iBjue_gUA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+<h2 id="model-architecture">Model Architecture</h2>
+<p><img src="/img/WorldModelFlow.svg" alt="Architecture Flow Chart"></p>
+<p><em>Figure 1: Architecture of the action-conditioned dynamics model (left) and the CEM inference objective (right).</em></p>
+<p>Model infrastructure greatly resembles that of PlaNet [1], with a conditional variational autoencoder and the GRU-shaped RSSM dynamics architecture. Changes arrive in the planning algorithms for both data collection and model deployment.</p>
+<h2 id="data-collection">Data Collection</h2>
+<div class="video-container">
+  <video controls preload="metadata">
+    <source src="/video/data.mp4" type="video/mp4">
+  </video>
+</div>
+<p><em>Figure 2: Data collection on the Hello Robot Stretch 3 (10x speed).</em></p>
+<p>The exploration objective primarily used in model training is Tokenizer round-trip residual [2]. The goal of the algorithm is to steer data collection to where the world model is likely to be wrong by focusing on the distance the predicted latent moves when its encoded frame is re-encoded.</p>
+<p>A small set of teleoperated demonstrations is also used to seed training. For the drawer task, each demonstration library consists of 5 episodes of 100 steps, which is only about 2 minutes of robot time at 4 Hz.</p>
+<h2 id="prediction-grid">Prediction Grid</h2>
+<p>During model inference, the world model is attempting to match the predicted states to the goal states shown in the bottom left version. Below is an example of how the model predicts forward at a frequency of 4 Hz, in order to best predict how to complete the given &rsquo;latent task'.</p>
+<h3 id="drawer-predictions">Drawer Predictions</h3>
+<div class="video-container">
+  <video autoplay loop muted playsinline preload="metadata">
+    <source src="/video/drawer_grid.mp4" type="video/mp4">
+  </video>
+</div>
+<p><em>Figure 3: Goal-guided rollout on the drawer task. Top: decoder predictions; middle: encoder inputs; bottom: current goal image and goal μ distance over rollout steps.</em></p>
+<h3 id="pick-and-place-predictions">Pick and Place Predictions</h3>
+<div class="video-container">
+  <video autoplay loop muted playsinline preload="metadata">
+    <source src="/video/pick_place_grid.mp4" type="video/mp4">
+  </video>
+</div>
+<p><em>Figure 4: Goal-guided rollout on the pick and place task. Top: decoder predictions; middle: encoder inputs; bottom: current goal image and goal KL over rollout steps.</em></p>
+<h2 id="goal-planning">Goal Planning</h2>
+<p>Task guidance is completed in a similar manner to pixel guidance, instead focusing on shortening the distance between the goal latent and where the predicted latent moves when its encoded frame is re-encoded.</p>
+<div class="video-container">
+  <video autoplay loop muted playsinline preload="metadata">
+    <source src="/video/drawer_example.mp4" type="video/mp4">
+  </video>
+</div>
+<p><em>Figure 5: Goal planning on the drawer task. Left: current camera view; right: true next frame, predicted next frame, and current goal image; bottom: goal μ distance over rollout steps.</em></p>
+<p>Actions are selected using the cross-entropy method (CEM). At each step, 100 candidate action sequences are sampled and refined over 4 iterations, and only the first action is executed before replanning. The planning horizon is 12 steps, or 3 seconds at 4 Hz.</p>
+<h3 id="goal-sequences">Goal Sequences</h3>
+<p>Most tasks take much longer than the 3 second planning horizon, which makes a single goal image difficult to plan towards. To manage this, the planner is given a sequence of goal frames captured from a teleoperated demonstration, such as the 50 goals used in the drawer rollout above. Each goal is encoded into the latent space, and the planner moves to the next goal when the following condition is met:</p>
+$$\frac{\lVert \mu_{goal} - \mu_t \rVert}{\lVert \mu_{next} - \mu_t \rVert} \le 1$$<p>where $\mu_t$ is the current latent mean, and $\mu_{goal}$ and $\mu_{next}$ are the latent means of the current and next goals. In other words, a goal is reached once the robot is closer to it than to the goal that follows. In Figure 5, this threshold is the dashed green line, and the dotted lines mark when each goal was reached. If multiple demonstrations are available, the planner can also select the one with an initial frame closest to the current state in latent space.</p>
+<h2 id="multiple-encoders">Multiple Encoders</h2>
+<p>Better performance was observed when utilizing multiple camera input tasks, as it allowed gripper position from pixels to be tracked more accurately and made the robot less likely to drop the cup in planning due to divergence from the goal latent. While this didn&rsquo;t apply to tasks such as the drawer, it was a worthy exploration and experiment for longer sequential tasks.</p>
+<div class="video-container">
+  <video autoplay loop muted playsinline preload="metadata">
+    <source src="/video/pick_and_place_multi.mp4" type="video/mp4">
+  </video>
+</div>
+<p><em>Figure 6: Pick and place with main and wrist cameras. Left: current camera views; right: true next frames, predicted next frames, and current goal images for each camera; bottom: goal μ distance over rollout steps.</em></p>
+<h2 id="safe-model-deployment-on-hardware">Safe Model Deployment on Hardware</h2>
+<p>World models are characterized by learning the effects robot actions have on the greater world, which typically characterizes itself for robots as end-effector velocity control. The Hello Robot Stretch 3 does not have a designated repository for velocity control beyond the base, so I developed a <a href="https://github.com/KThompson2002/stretch_cbf_control">ROS 2 package</a> for it. The ROS node builds the kinematic model from the robot&rsquo;s URDF with Pinocchio, and then computes a 6×7 Jacobian at the grasp center covering the differential-drive base (forward motion and rotation), the lift, the telescoping arm (four prismatic segments collapsed into one DOF) and the 3-DOF wrist. It then solves the inverse kinematics with weighted damped least squares. Per-joint weights make the controller favor the arm and lift over the base, and the damping keeps it stable near singularities. Gripper control has two configurations: latched open/close, or velocity jogging.</p>
+<p><img src="/img/VelCtrlFlow.svg" alt="Velocity Control Flowchart"></p>
+<p><em>Figure 7: Control pipeline from world model actions to joint velocities on the robot.</em></p>
+<p><img src="/img/vel_Ctrl.png" alt="End-effector velocity tracking plots"></p>
+<p><em>Figure 8: Expected vs. actual end-effector position during velocity control. Left: x, y, and z position and error over time (shaded while commanding); right: path in the x-y plane.</em></p>
+<p>Additionally, because data collection is characterized by exploration and environment interaction, it is highly important for the robot to be unable to collide with objects beyond the intended scene. To manage this, a box-constraint control barrier function filter is applied to the end-effector position in either 3D or 2D. Velocity within the box is limited to $-\alpha\,(x - x_{\min}) \le v \le \alpha\,(x_{\max} - x)$ so the end effector smoothly comes to a stop at the edges of the box.</p>
+<p><img src="/img/CBF.png" alt="Control Barrier Function Filter"></p>
+<p><em>Figure 9: Box constraint (green) applied to the end-effector position by the control barrier function filter.</em></p>
+<h2 id="citations">Citations</h2>
+<p>Model is built off of work developed by
+<a href="https://agaggar.github.io/" target="_blank" 
+rel="noopener">Ayush Gaggar</a>, Ph.D. candidate and researcher in the <a href="https://murpheylab.github.io/" target="_blank" 
+rel="noopener">Interactive and Emergent Autonomy Lab</a>
+at Northwestern University.</p>
+<p>[1] Hafner et al., &ldquo;Learning Latent Dynamics for Planning from Pixels&rdquo; (ICML 2019 / arXiv:1811.04551)</p>
+<p>[2] Nicklas Hansen and Xiaolong Wang, &ldquo;Hallucination in World Models is Predictable and Preventable&rdquo; (NeurIPS 2026 / arXiv:2606.27326)</p>
+
+
+        
+
+        
+            <hr/>
+            <section id="social-share">
+              <div class="list-inline footer-links">
+                
+
+<div class="share-box" aria-hidden="true">
+    <ul class="share">
+      
+      <li>
+        <a href="//twitter.com/share?url=http%3a%2f%2flocalhost%3a1313%2fprojects%2fworld_model%2f&amp;text=Exploring%20Task%20Guidance%20for%20Data%20Driven%20World%20Models%20on%20Hardware&amp;via=" target="_blank" title="Share on Twitter">
+          <i class="fab fa-twitter"></i>
+        </a>
+      </li>
+  
+      
+      <li>
+        <a href="//www.facebook.com/sharer/sharer.php?u=http%3a%2f%2flocalhost%3a1313%2fprojects%2fworld_model%2f" target="_blank" title="Share on Facebook">
+          <i class="fab fa-facebook"></i>
+        </a>
+      </li>
+  
+      
+      <li>
+        <a href="//reddit.com/submit?url=http%3a%2f%2flocalhost%3a1313%2fprojects%2fworld_model%2f&amp;title=Exploring%20Task%20Guidance%20for%20Data%20Driven%20World%20Models%20on%20Hardware" target="_blank" title="Share on Reddit">
+          <i class="fab fa-reddit"></i>
+        </a>
+      </li>
+  
+      
+      <li>
+        <a href="//www.linkedin.com/shareArticle?url=http%3a%2f%2flocalhost%3a1313%2fprojects%2fworld_model%2f&amp;title=Exploring%20Task%20Guidance%20for%20Data%20Driven%20World%20Models%20on%20Hardware" target="_blank" title="Share on LinkedIn">
+          <i class="fab fa-linkedin"></i>
+        </a>
+      </li>
+  
+      
+      <li>
+        <a href="//www.stumbleupon.com/submit?url=http%3a%2f%2flocalhost%3a1313%2fprojects%2fworld_model%2f&amp;title=Exploring%20Task%20Guidance%20for%20Data%20Driven%20World%20Models%20on%20Hardware" target="_blank" title="Share on StumbleUpon">
+          <i class="fab fa-stumbleupon"></i>
+        </a>
+      </li>
+  
+      
+      <li>
+        <a href="//www.pinterest.com/pin/create/button/?url=http%3a%2f%2flocalhost%3a1313%2fprojects%2fworld_model%2f&amp;description=Exploring%20Task%20Guidance%20for%20Data%20Driven%20World%20Models%20on%20Hardware" target="_blank" title="Share on Pinterest">
+          <i class="fab fa-pinterest"></i>
+        </a>
+      </li>
+    </ul>
+  </div>
+  
+
+              </div>
+            </section>
+        
+
+        
+          
+
+          
+        
+      </article>
+
+      
+        <ul class="pager blog-pager">
+          
+            <li class="previous">
+              <a href="http://localhost:1313/projects/ekf_slam/" data-toggle="tooltip" data-placement="top" title="Turtlebot3 EKF SLAM from Scratch">&larr; Previous Post</a>
+            </li>
+          
+          
+        </ul>
+      
+
+
+      
+
+      
+
+      
+        
+      
+
+    </div>
+  </div>
+</div>
+
+      <footer>
+  <div class="container">
+    
+    <div class="row">
+      <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+        <ul class="list-inline text-center footer-links">
+          
+              <li>
+		
+		  <a href="mailto:kylezthompson@gmail.com" title="Email me">
+		
+                  <span class="fa-stack fa-lg">
+                    <i class="fas fa-circle fa-stack-2x"></i>
+                    <i class="fas fa-envelope fa-stack-1x fa-inverse"></i>
+                  </span>
+                </a>
+              </li>
+              <li>
+		
+		  <a href="https://github.com/KThompson2002" title="GitHub">
+		
+                  <span class="fa-stack fa-lg">
+                    <i class="fas fa-circle fa-stack-2x"></i>
+                    <i class="fab fa-github fa-stack-1x fa-inverse"></i>
+                  </span>
+                </a>
+              </li>
+              <li>
+		
+		  <a href="https://linkedin.com/in/kyle-z-thompson" title="LinkedIn">
+		
+                  <span class="fa-stack fa-lg">
+                    <i class="fas fa-circle fa-stack-2x"></i>
+                    <i class="fab fa-linkedin fa-stack-1x fa-inverse"></i>
+                  </span>
+                </a>
+              </li>
+          
+          
+          
+        </ul>
+        <p class="credits copyright text-muted">
+          
+            
+              <a href="yourwebsite.com">Kyle Thompson</a>
+            
+          
+
+          &nbsp;&bull;&nbsp;&copy;
+          
+            2026
+          
+
+          
+            &nbsp;&bull;&nbsp;
+            <a href="http://localhost:1313/">Kyle Thompson</a>
+          
+        </p>
+        
+        <p class="credits theme-by text-muted">
+          <a href="https://gohugo.io">Hugo v0.152.0</a> powered &nbsp;&bull;&nbsp; Theme <a href="https://github.com/halogenica/beautifulhugo">Beautiful Hugo</a> adapted from <a href="https://deanattali.com/beautiful-jekyll/">Beautiful Jekyll</a>
+          
+        </p>
+      </div>
+    </div>
+  </div>
+</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.js" integrity="sha384-cMkvdD8LoxVzGF/RPUKAcvmm49FQ0oxwDF3BGKtDXcEc+T1b2N+teh/OJfpU0jr6" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/contrib/auto-render.min.js" integrity="sha384-hCXGrW6PitJEwbkoStFjeJxv+fSOOQKOPbJxSfM6G5sWZjAyWhXiTIIAmQqnlLlh" crossorigin="anonymous" onload="renderMathInElement(document.body);"></script>
+<script src="https://code.jquery.com/jquery-3.7.0.slim.min.js" integrity="sha384-w5y/xIeYixWvfM+A1cEbmHPURnvyqmVg5eVENruEdDjcyRLUSNej7512JQGspFUr" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@3.4.1/dist/js/bootstrap.min.js" integrity="sha384-aJ21OjlMXNL5UyIl/XNwTMqvzeRMZH2w8c5cRVpzpU8Y5bApTppSuUkhZXN0VxHd" crossorigin="anonymous"></script>
+
+<script src="http://localhost:1313/js/main.js"></script>
+<script src="http://localhost:1313/js/highlight.min.js"></script>
+<script> hljs.initHighlightingOnLoad(); </script>
+<script> $(document).ready(function() {$("pre.chroma").css("padding","0");}); </script><script src="https://cdnjs.cloudflare.com/ajax/libs/photoswipe/4.1.2/photoswipe.min.js" integrity="sha384-QELNnmcmU8IR9ZAykt67vGr9/rZJdHbiWi64V88fCPaOohUlHCqUD/unNN0BXSqy" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/photoswipe/4.1.2/photoswipe-ui-default.min.js" integrity="sha384-m67o7SkQ1ALzKZIFh4CiTA8tmadaujiTa9Vu+nqPSwDOqHrDmxLezTdFln8077+q" crossorigin="anonymous"></script><script src="http://localhost:1313/js/load-photoswipe.js"></script>
+
+
+
+
+
+
+
+
+
+
+    
+  </body>
+</html>
+
